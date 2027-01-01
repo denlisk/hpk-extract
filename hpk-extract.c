@@ -4,6 +4,7 @@
 #include <sys/stat.h>
 #include <sys/types.h>
 #include <zlib.h>
+#include <stdio.h>
 
 #ifdef _WIN32
 #include <direct.h>
